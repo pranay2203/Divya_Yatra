@@ -1,0 +1,157 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DivyaYatra | Learning Visualizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-cinematic viz-cinematic">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <h1 class="brand">DivyaYatra</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Explore</a>
+        <a href="bookings.html">My Bookings</a>
+        <a href="profile.html">Profile</a>
+        <a href="visualizer.html" class="active">DSA Lab</a>
+        <a href="auth.html">Login / Sign Up</a>
+      </nav>
+      <a href="destinations.html" class="btn btn-top">Book Now</a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <section class="viz-hero card">
+        <p class="eyebrow">Live Demo Mode</p>
+        <h2 class="section-title">Data Structures in a Cinematic Walkthrough</h2>
+        <p class="section-subtitle">
+          One-click explanation for external evaluators: each block shows what happens in real booking systems.
+        </p>
+        <div class="hero-actions">
+          <button id="runFullDemo" class="btn">Run Full Demo</button>
+          <a href="#conceptStrip" class="btn btn-outline">See Simple Concepts</a>
+        </div>
+        <p id="demoStatus" class="viz-note">Press "Run Full Demo" for an automatic guided flow.</p>
+      </section>
+
+      <section id="conceptStrip" class="concept-strip">
+        <article class="card concept-card">
+          <h4>Queue</h4>
+          <p>Bookings are handled in order: first come, first served.</p>
+        </article>
+        <article class="card concept-card">
+          <h4>Search</h4>
+          <p>Booking ID lookups return results instantly.</p>
+        </article>
+        <article class="card concept-card">
+          <h4>Sorting</h4>
+          <p>Destinations can be organized by rating or price quickly.</p>
+        </article>
+      </section>
+
+      <section class="card complexity-panel">
+        <h3>Performance Insights</h3>
+        <p id="complexityTitle" class="viz-note">Run any demo to highlight its complexity.</p>
+        <div id="complexityGrid" class="complexity-grid"></div>
+      </section>
+
+      <div class="viz-grid">
+        <section class="card viz-module">
+          <h3>Bookings in Order</h3>
+          <p class="module-note">People are served in the same order they booked.</p>
+          <div id="vizQueue" class="viz-row"></div>
+          <button data-viz="queue" class="btn small">Run</button>
+        </section>
+
+        <section class="card viz-module">
+          <h3>Fast ID Search</h3>
+          <p class="module-note">Find booking details by unique ID.</p>
+          <div id="vizHash" class="viz-col"></div>
+          <button data-viz="hash" class="btn small">Run</button>
+        </section>
+
+        <section class="card viz-module">
+          <h3>Stack Operations</h3>
+          <p class="module-note">Last added item is removed first.</p>
+          <div id="vizStack" class="viz-row"></div>
+          <button data-viz="stack" class="btn small">Run</button>
+        </section>
+
+        <section class="card viz-module">
+          <h3>Deque Operations</h3>
+          <p class="module-note">Insert and remove from both ends.</p>
+          <div id="vizDeque" class="viz-row"></div>
+          <button data-viz="deque" class="btn small">Run</button>
+        </section>
+
+        <section class="card viz-module">
+          <h3>Priority Queue (Heap)</h3>
+          <p class="module-note">High-priority entries are processed first.</p>
+          <div id="vizPriority" class="viz-row"></div>
+          <button data-viz="priority" class="btn small">Run</button>
+        </section>
+
+        <section class="card viz-module">
+          <h3>Linked List Operations</h3>
+          <p class="module-note">Insert, delete, reverse, and detect loops.</p>
+          <div id="vizLinkedList" class="viz-row"></div>
+          <button data-viz="linked" class="btn small">Run</button>
+        </section>
+
+        <section class="card viz-module">
+          <h3>Sorting Demo (All)</h3>
+          <p class="module-note">Compare multiple sorting strategies visually.</p>
+          <div id="vizSort" class="viz-row"></div>
+          <button data-viz="sort" class="btn small">Run</button>
+        </section>
+
+        <section class="card viz-module">
+          <h3>Linear Search</h3>
+          <p class="module-note">Checks values one by one.</p>
+          <div id="vizLinear" class="viz-row"></div>
+          <button data-viz="linear" class="btn small">Run</button>
+        </section>
+
+        <section class="card viz-module">
+          <h3>Binary Search</h3>
+          <p class="module-note">Cuts search space in half each step.</p>
+          <div id="vizBinary" class="viz-row"></div>
+          <button data-viz="binary" class="btn small">Run</button>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer site-footer-rich">
+    <div class="container footer-grid">
+      <div>
+        <h4>About DivyaYatra</h4>
+        <p>Temple and tourist ticket booking platform powered by practical data structures.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Support: +91 90000 00000</p>
+        <p>Email: support@divyayatra.in</p>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <p>Terms & Conditions</p>
+        <p>Privacy Policy</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/dsa.js"></script>
+  <script src="js/auth-flow.js"></script>
+  <script src="js/visualizer.js"></script>
+  <script src="js/scroll-animate.js"></script>
+  <script src="js/ui-effects.js"></script>
+</body>
+</html>
+
+

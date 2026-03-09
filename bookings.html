@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DivyaYatra | My Bookings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-cinematic">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <h1 class="brand">DivyaYatra</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Explore</a>
+        <a href="bookings.html" class="active">My Bookings</a>
+        <a href="profile.html">Profile</a>
+        <a href="visualizer.html">DSA Lab</a>
+        <a href="auth.html">Login / Sign Up</a>
+      </nav>
+      <a href="destinations.html" class="btn btn-top">Book Now</a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container bookings-layout">
+      <section class="card page-hero">
+        <p class="page-chip">Track And Verify</p>
+        <h2 class="section-title">My Bookings</h2>
+        <p class="section-subtitle">Search by booking ID and view your live booking flow in one place.</p>
+      </section>
+
+      <section class="card">
+        <h2>Search Booking by ID</h2>
+        <div class="search-row">
+          <input type="text" id="searchBookingId" placeholder="Enter booking ID (e.g. DY-ABC123)" />
+          <button id="searchBtn" class="btn">Search</button>
+        </div>
+        <div id="searchResult" class="message"></div>
+      </section>
+
+      <section class="card">
+        <h2>Upcoming Bookings</h2>
+        <ul id="queueList" class="booking-list"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Past Bookings</h2>
+        <ul id="historyList" class="booking-list"></ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer site-footer-rich">
+    <div class="container footer-grid">
+      <div>
+        <h4>About DivyaYatra</h4>
+        <p>Temple and tourist ticket booking platform powered by practical data structures.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Support: +91 90000 00000</p>
+        <p>Email: support@divyayatra.in</p>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <p>Terms & Conditions</p>
+        <p>Privacy Policy</p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/dsa.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/booking-utils.js"></script>
+  <script src="js/auth-flow.js"></script>
+  <script src="js/bookings.js"></script>
+  <script src="js/scroll-animate.js"></script>
+  <script src="js/ui-effects.js"></script>
+</body>
+</html>
+
+

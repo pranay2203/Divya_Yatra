@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DivyaYatra | Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-cinematic">
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <h1 class="brand">DivyaYatra</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Explore</a>
+        <a href="bookings.html">My Bookings</a>
+        <a href="profile.html" class="active">Profile</a>
+        <a href="visualizer.html">DSA Lab</a>
+      </nav>
+      <a href="destinations.html" class="btn btn-top">Book Now</a>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <section class="card page-hero">
+        <p class="page-chip">User Profile</p>
+        <h2 class="section-title">My Account</h2>
+        <p class="section-subtitle">View your profile and booking statistics.</p>
+      </section>
+
+      <section class="auth-grid">
+        <article class="card">
+          <h3>Profile Details</h3>
+          <p><strong>Name:</strong> <span id="profileName">-</span></p>
+          <p><strong>Email:</strong> <span id="profileEmail">-</span></p>
+        </article>
+        <article class="card">
+          <h3>Booking Summary</h3>
+          <p><strong>Total bookings:</strong> <span id="totalBookings">0</span></p>
+          <p><strong>Upcoming bookings:</strong> <span id="upcomingBookings">0</span></p>
+          <button id="logoutBtn" class="btn" type="button">Logout</button>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer site-footer-rich">
+    <div class="container footer-grid">
+      <div>
+        <h4>About DivyaYatra</h4>
+        <p>Temple and tourist ticket booking platform powered by practical data structures.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Support: +91 90000 00000</p>
+        <p>Email: support@divyayatra.in</p>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <p>Terms & Conditions</p>
+        <p>Privacy Policy</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/storage.js"></script>
+  <script src="js/auth-flow.js"></script>
+  <script src="js/profile.js"></script>
+  <script src="js/scroll-animate.js"></script>
+  <script src="js/ui-effects.js"></script>
+</body>
+</html>
+
+

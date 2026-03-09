@@ -1,0 +1,21 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f3f67"/>
+      <stop offset="60%" stop-color="#4f77a6"/>
+      <stop offset="100%" stop-color="#b4c8df"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5c88ba"/>
+      <stop offset="100%" stop-color="#30557e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <rect y="560" width="1200" height="240" fill="url(#water)"/>
+  <ellipse cx="600" cy="520" rx="260" ry="130" fill="#f3ede0"/>
+  <rect x="540" y="280" width="120" height="220" fill="#f7f2e8"/>
+  <polygon points="600,210 520,300 680,300" fill="#f7f2e8"/>
+  <rect x="420" y="350" width="70" height="170" fill="#f7f2e8"/>
+  <rect x="710" y="350" width="70" height="170" fill="#f7f2e8"/>
+  <path d="M600 420 C540 470 500 520 500 560 L700 560 C700 520 660 470 600 420 Z" fill="#d9d2c2"/>
+</svg>
